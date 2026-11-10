@@ -151,8 +151,6 @@ Elle peut être relancée sans risque à tout moment. Les fichiers introuvables 
 Le conteneur dispose d'un `HEALTHCHECK` qui interroge la route `/health` (accès à la base compris). Après un démarrage, compte environ une minute : la maintenance s'exécute avant le serveur, et peut durer plus longtemps sur une grosse bibliothèque.
 
 
-```
-
 ## 📜 Licence
 
 MIT — libre d’usage, de partage et de modification.
